@@ -5,3 +5,7 @@ build:
 # remove the old binary
 clean:
     rm redis
+
+# run the project
+run:
+    ./redis
