@@ -58,7 +58,7 @@ double elapsed_ms(std::chrono::steady_clock::time_point start,
 }
 
 void print_elapsed_ms(double ms) {
-  std::cout << "Elapsed time: " << ms << std::endl;
+  std::cout << "Elapsed time: " << ms << "ms" << std::endl;
 }
 
 void print_test_name(const std::string NAME) { std::cout << NAME << std::endl; }
